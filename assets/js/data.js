@@ -5,7 +5,7 @@
  */
 (function (app) {
   app.data = {
-    recipientName: "Maulidina",
+    recipientName: "Ibu Ayu Maulidina",
     pageTitle: "Arsip Ulang Tahun — Ayu Maulidina",
     archiveMeta: {
       code: "DOC-BDAY-01",
@@ -43,21 +43,21 @@
           caption: "Hal-hal baik sering dimulai dari pagi yang tenang dan langkah-langkah kecil yang konsisten.",
         },
         {
-          image: "assets/images/slide-02.svg",
+          image: "assets/images/slide-02.jpeg",
           alt: "Ilustrasi arsip kamera analog dan gulungan film kenangan",
           dateStamp: "07 APR 2024",
           location: "CATATAN PERJALANAN // REEL 02",
           caption: "Setiap tawa dan jeda di tengah hari punya caranya sendiri untuk tinggal lebih lama di ingatan.",
         },
         {
-          image: "assets/images/slide-03.svg",
+          image: "assets/images/slide-03.jpeg",
           alt: "Ilustrasi arsip lampu jalan hangat di malam hari",
           dateStamp: "22 AGU 2025",
           location: "JALAN SORE // LAMPU TUNGSTEN",
           caption: "Di antara hari-hari yang ramai maupun sunyi, selalu ada cahaya hangat yang menuntun pulang.",
         },
         {
-          image: "assets/images/slide-04.svg",
+          image: "assets/images/slide-04.jpeg",
           alt: "Ilustrasi arsip buku catatan dengan stempel merah",
           dateStamp: "14 DES 2026",
           location: "BABAK BARU // HARI INI",
