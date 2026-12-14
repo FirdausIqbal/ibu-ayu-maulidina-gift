@@ -1,26 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" fill="none">
-  <rect width="800" height="540" fill="#1B1612"/>
-  <radialGradient id="g1" cx="50%" cy="38%" r="55%">
-    <stop offset="0%" stop-color="#F4C97A" stop-opacity="0.45"/>
-    <stop offset="100%" stop-color="#12100E" stop-opacity="0"/>
+  <rect width="800" height="540" fill="#FBECE8"/>
+  <radialGradient id="g1" cx="50%" cy="38%" r="58%">
+    <stop offset="0%" stop-color="#FFFDF9" stop-opacity="0.9"/>
+    <stop offset="100%" stop-color="#F6D5DC" stop-opacity="0.35"/>
   </radialGradient>
   <rect width="800" height="540" fill="url(#g1)"/>
-  <!-- Window Frame -->
-  <rect x="240" y="70" width="320" height="270" rx="6" fill="#2A2119" stroke="#594635" stroke-width="4"/>
-  <rect x="260" y="90" width="130" height="110" fill="#3B2E21"/>
-  <rect x="410" y="90" width="130" height="110" fill="#3B2E21"/>
-  <rect x="260" y="216" width="130" height="104" fill="#31261B"/>
-  <rect x="410" y="216" width="130" height="104" fill="#31261B"/>
-  <!-- Warm Sunbeam -->
-  <polygon points="260,90 540,90 670,470 150,470" fill="#F4C97A" opacity="0.1"/>
-  <!-- Table & Warm Mug -->
-  <rect x="110" y="380" width="580" height="22" rx="4" fill="#2D231B"/>
-  <rect x="355" y="314" width="76" height="66" rx="8" fill="#F2EAD8"/>
-  <path d="M431 328 H447 C457 328 457 362 447 362 H431" stroke="#F2EAD8" stroke-width="8" fill="none"/>
-  <path d="M380 296 C375 280 390 272 385 256" stroke="#F4C97A" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
-  <path d="M402 296 C397 278 412 270 407 252" stroke="#F4C97A" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
-  <!-- Film Sprocket Borders -->
-  <rect x="0" y="0" width="800" height="26" fill="#0E0C0A"/>
-  <rect x="0" y="514" width="800" height="26" fill="#0E0C0A"/>
-  <text x="28" y="492" fill="#F2EAD8" opacity="0.45" font-family="Courier New, monospace" font-size="16" letter-spacing="3">35MM FRAME // 01</text>
+  <!-- Soft Window Frame -->
+  <rect x="240" y="70" width="320" height="270" rx="10" fill="#FFFBF6" stroke="#E0B6BF" stroke-width="4"/>
+  <rect x="260" y="90" width="130" height="110" fill="#FCEAB8" opacity="0.45"/>
+  <rect x="410" y="90" width="130" height="110" fill="#F9D2C2" opacity="0.45"/>
+  <rect x="260" y="216" width="130" height="104" fill="#FCE8EC" opacity="0.65"/>
+  <rect x="410" y="216" width="130" height="104" fill="#E2D4F0" opacity="0.45"/>
+  <!-- Sunbeam -->
+  <polygon points="260,90 540,90 670,470 150,470" fill="#FFFDF9" opacity="0.35"/>
+  <!-- Pastel Table & Cream Mug -->
+  <rect x="110" y="380" width="580" height="22" rx="6" fill="#E9B8C4"/>
+  <rect x="355" y="314" width="76" height="66" rx="10" fill="#FFFBF6" stroke="#C98A99" stroke-width="2.5"/>
+  <path d="M431 328 H447 C457 328 457 362 447 362 H431" stroke="#C98A99" stroke-width="7" fill="none"/>
+  <path d="M380 296 C375 280 390 272 385 256" stroke="#E98CA3" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <path d="M402 296 C397 278 412 270 407 252" stroke="#D99B8C" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+  <!-- Pastel Film Borders -->
+  <rect x="0" y="0" width="800" height="24" fill="#E9C7CE"/>
+  <rect x="0" y="516" width="800" height="24" fill="#E9C7CE"/>
+  <text x="28" y="492" fill="#7D5663" opacity="0.75" font-family="Courier New, monospace" font-size="16" letter-spacing="3">PASTEL FRAME // 01</text>
 </svg>

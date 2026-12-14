@@ -1,20 +1,28 @@
-/* Design Tokens — Semi-Documentary Warm Archive */
+/* Design Tokens — Feminine Pastel, Pink & Cream Archive */
 :root {
-  /* Wajib sesuai brief */
-  --bg-dark: #12100E;
-  --tungsten: #F4C97A;
-  --paper: #F2EAD8;
-  --ink: #231F1B;
-  --stamp-red: #9E3B33;
+  /* Palet utama pastel, pink & krim */
+  --bg-dark: #24191F;
+  --bg-cream: #FFF7F2;
+  --bg-blush: #FCE8EC;
+  --tungsten: #F6C8C7;
+  --tungsten-gold: #FADBB8;
+  --pink-primary: #E98CA3;
+  --pink-strong: #DF7892;
+  --pink-deep: #B8526B;
+  --pastel-lavender: #E2D4F0;
+  --pastel-mint: #D4EFE6;
+  --pastel-butter: #FCEAB8;
+  --pastel-peach: #F9D2C2;
+  --paper: #FFFBF6;
+  --ink: #3D2B32;
+  --stamp-red: #C25369;
 
-  /* Turunan hangat pendukung */
-  --bg-elevated: #1D1916;
-  --bg-card: #221D19;
-  --border-warm: rgba(244, 201, 122, 0.22);
-  --text-light: #F2EAD8;
-  --text-muted: rgba(242, 234, 216, 0.72);
-  --tungsten-soft: rgba(244, 201, 122, 0.16);
-  --shadow-dark: rgba(0, 0, 0, 0.55);
+  /* Turunan lembut pendukung */
+  --bg-card: rgba(255, 251, 246, 0.9);
+  --border-warm: rgba(201, 138, 153, 0.36);
+  --text-light: #FFF7F2;
+  --text-muted: rgba(61, 43, 50, 0.74);
+  --shadow-dark: rgba(132, 74, 92, 0.18);
 
   /* Tipografi kontras dokumenter */
   --font-mono: "Courier New", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
@@ -26,10 +34,11 @@
   --dur-scene: 560ms;
 
   /* Radius & lapisan */
-  --radius-sm: 4px;
-  --radius-md: 10px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
   --z-scene: 10;
-  --z-grain: 40;
+  --z-grain: 35;
+  --z-celebration: 45;
   --z-hud: 60;
   --z-modal: 90;
 }

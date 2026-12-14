@@ -108,6 +108,10 @@
     });
     updateBlowVisuals(0);
     syncCandlesUi();
+    if (app.effects) {
+      app.effects.launchConfetti({ count: 48 });
+      app.effects.launchBalloons({ count: 8 });
+    }
     if (continueBtn) continueBtn.focus();
   }
 

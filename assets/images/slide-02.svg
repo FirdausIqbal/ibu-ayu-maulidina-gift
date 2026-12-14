@@ -1,26 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" fill="none">
-  <rect width="800" height="540" fill="#181410"/>
-  <radialGradient id="g2" cx="48%" cy="48%" r="52%">
-    <stop offset="0%" stop-color="#F4C97A" stop-opacity="0.32"/>
-    <stop offset="100%" stop-color="#12100E" stop-opacity="0"/>
+  <rect width="800" height="540" fill="#F9E8F0"/>
+  <radialGradient id="g2" cx="48%" cy="48%" r="54%">
+    <stop offset="0%" stop-color="#FFFBF6" stop-opacity="0.9"/>
+    <stop offset="100%" stop-color="#E2D4F0" stop-opacity="0.45"/>
   </radialGradient>
   <rect width="800" height="540" fill="url(#g2)"/>
-  <!-- Film Strip -->
+  <!-- Pastel Film Strip -->
   <g transform="translate(90 310) rotate(-7)">
-    <rect width="620" height="110" rx="4" fill="#231D17" stroke="#4F4032" stroke-width="2"/>
-    <rect x="44" y="18" width="110" height="74" fill="#3D3126"/>
-    <rect x="178" y="18" width="110" height="74" fill="#4A3A2B"/>
-    <rect x="312" y="18" width="110" height="74" fill="#3D3126"/>
-    <rect x="446" y="18" width="110" height="74" fill="#4A3A2B"/>
+    <rect width="620" height="110" rx="8" fill="#F3D3DC" stroke="#C98A99" stroke-width="2"/>
+    <rect x="44" y="18" width="110" height="74" rx="4" fill="#FFFBF6"/>
+    <rect x="178" y="18" width="110" height="74" rx="4" fill="#FCEAB8"/>
+    <rect x="312" y="18" width="110" height="74" rx="4" fill="#D4EFE6"/>
+    <rect x="446" y="18" width="110" height="74" rx="4" fill="#F9D2C2"/>
   </g>
-  <!-- Vintage Camera Silhouette -->
-  <rect x="260" y="150" width="280" height="175" rx="16" fill="#2A221B" stroke="#7A6245" stroke-width="3"/>
-  <rect x="320" y="122" width="120" height="28" rx="6" fill="#382D24" stroke="#7A6245" stroke-width="2"/>
-  <circle cx="400" cy="240" r="56" fill="#171310" stroke="#C8A56B" stroke-width="5"/>
-  <circle cx="400" cy="240" r="34" fill="#241D17" stroke="#F4C97A" stroke-width="1.5" opacity="0.7"/>
-  <circle cx="388" cy="226" r="10" fill="#F4C97A" opacity="0.28"/>
-  <rect x="478" y="172" width="38" height="24" rx="4" fill="#9E3B33"/>
-  <rect x="0" y="0" width="800" height="26" fill="#0E0C0A"/>
-  <rect x="0" y="514" width="800" height="26" fill="#0E0C0A"/>
-  <text x="28" y="492" fill="#F2EAD8" opacity="0.45" font-family="Courier New, monospace" font-size="16" letter-spacing="3">35MM FRAME // 02</text>
+  <!-- Cute Cream & Pink Analog Camera -->
+  <rect x="260" y="150" width="280" height="175" rx="20" fill="#FFFBF6" stroke="#C98A99" stroke-width="3.5"/>
+  <rect x="320" y="122" width="120" height="28" rx="8" fill="#F5DADF" stroke="#C98A99" stroke-width="2"/>
+  <circle cx="400" cy="240" r="56" fill="#E98CA3" stroke="#FFFBF6" stroke-width="5"/>
+  <circle cx="400" cy="240" r="34" fill="#3D2B32" stroke="#F6C8C7" stroke-width="2"/>
+  <circle cx="388" cy="226" r="10" fill="#FFFBF6" opacity="0.55"/>
+  <rect x="478" y="172" width="38" height="24" rx="6" fill="#C25369"/>
+  <rect x="0" y="0" width="800" height="24" fill="#E9C7CE"/>
+  <rect x="0" y="516" width="800" height="24" fill="#E9C7CE"/>
+  <text x="28" y="492" fill="#7D5663" opacity="0.75" font-family="Courier New, monospace" font-size="16" letter-spacing="3">PASTEL FRAME // 02</text>
 </svg>

@@ -36,6 +36,10 @@
       controller.onEnter();
     }
 
+    if (targetNum === 2 && app.effects) {
+      app.effects.launchBalloons({ count: 5, ambient: true });
+    }
+
     if (activeEl) {
       setTimeout(function () {
         focusSceneTarget(activeEl);
@@ -44,6 +48,9 @@
   }
 
   function resetExperience() {
+    if (app.effects) {
+      app.effects.clearEffects();
+    }
     app.state.resetAll();
     Object.keys(app.scenes).forEach(function (key) {
       const scene = app.scenes[key];

@@ -1,24 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" fill="none">
-  <rect width="800" height="540" fill="#15120F"/>
-  <radialGradient id="g3" cx="50%" cy="40%" r="50%">
-    <stop offset="0%" stop-color="#F4C97A" stop-opacity="0.38"/>
-    <stop offset="100%" stop-color="#12100E" stop-opacity="0"/>
+  <rect width="800" height="540" fill="#FCEEE8"/>
+  <radialGradient id="g3" cx="50%" cy="38%" r="54%">
+    <stop offset="0%" stop-color="#FCEAB8" stop-opacity="0.7"/>
+    <stop offset="100%" stop-color="#F6D5DC" stop-opacity="0.4"/>
   </radialGradient>
   <rect width="800" height="540" fill="url(#g3)"/>
-  <!-- Horizon / Evening Street -->
-  <rect x="0" y="340" width="800" height="200" fill="#1D1814"/>
-  <!-- Street Lamps -->
-  <line x1="210" y1="150" x2="210" y2="380" stroke="#4D3E31" stroke-width="6"/>
-  <circle cx="210" cy="145" r="16" fill="#F4C97A" opacity="0.9"/>
-  <circle cx="210" cy="145" r="46" fill="#F4C97A" opacity="0.16"/>
-  <line x1="560" y1="175" x2="560" y2="365" stroke="#4D3E31" stroke-width="5"/>
-  <circle cx="560" cy="170" r="13" fill="#F4C97A" opacity="0.85"/>
-  <circle cx="560" cy="170" r="38" fill="#F4C97A" opacity="0.14"/>
-  <!-- Bokeh Circles -->
-  <circle cx="340" cy="240" r="18" fill="#F4C97A" opacity="0.12"/>
-  <circle cx="420" cy="210" r="11" fill="#9E3B33" opacity="0.25"/>
-  <circle cx="470" cy="255" r="22" fill="#F4C97A" opacity="0.09"/>
-  <rect x="0" y="0" width="800" height="26" fill="#0E0C0A"/>
-  <rect x="0" y="514" width="800" height="26" fill="#0E0C0A"/>
-  <text x="28" y="492" fill="#F2EAD8" opacity="0.45" font-family="Courier New, monospace" font-size="16" letter-spacing="3">35MM FRAME // 03</text>
+  <!-- Soft Lavender Horizon -->
+  <rect x="0" y="340" width="800" height="200" fill="#EADFF2"/>
+  <!-- Pastel Lanterns / Street Lamps -->
+  <line x1="210" y1="150" x2="210" y2="380" stroke="#C98A99" stroke-width="6"/>
+  <circle cx="210" cy="145" r="18" fill="#FCEAB8" stroke="#E98CA3" stroke-width="2"/>
+  <circle cx="210" cy="145" r="46" fill="#FCEAB8" opacity="0.32"/>
+  <line x1="560" y1="175" x2="560" y2="365" stroke="#C98A99" stroke-width="5"/>
+  <circle cx="560" cy="170" r="15" fill="#F9D2C2" stroke="#E98CA3" stroke-width="2"/>
+  <circle cx="560" cy="170" r="38" fill="#F9D2C2" opacity="0.34"/>
+  <!-- Pastel Bokeh -->
+  <circle cx="340" cy="235" r="20" fill="#E98CA3" opacity="0.22"/>
+  <circle cx="420" cy="205" r="13" fill="#D4EFE6" opacity="0.65"/>
+  <circle cx="470" cy="250" r="24" fill="#FFFBF6" opacity="0.55"/>
+  <rect x="0" y="0" width="800" height="24" fill="#E9C7CE"/>
+  <rect x="0" y="516" width="800" height="24" fill="#E9C7CE"/>
+  <text x="28" y="492" fill="#7D5663" opacity="0.75" font-family="Courier New, monospace" font-size="16" letter-spacing="3">PASTEL FRAME // 03</text>
 </svg>

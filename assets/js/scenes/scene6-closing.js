@@ -35,11 +35,18 @@
     }
   }
 
+  function onEnter() {
+    if (app.effects) {
+      app.effects.launchConfetti({ count: 42 });
+      app.effects.launchBalloons({ count: 9 });
+    }
+  }
+
   function reset() {
     isResetting = false;
     if (restartBtn) restartBtn.disabled = false;
   }
 
   app.scenes = app.scenes || {};
-  app.scenes.scene6 = { init: init, reset: reset };
+  app.scenes.scene6 = { init: init, onEnter: onEnter, reset: reset };
 })(window.BirthdayApp = window.BirthdayApp || {});
