@@ -1,0 +1,330 @@
+/* Base Reset, 100svh Mobile-First Shell, Film Grain & Accessibility */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+  font-family: var(--font-serif);
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible {
+  outline: 2px solid var(--tungsten);
+  outline-offset: 3px;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.app-shell {
+  position: relative;
+  width: 100%;
+  height: 100svh;
+  min-height: 100svh;
+  background: radial-gradient(circle at 50% 35%, rgba(244, 201, 122, 0.06), transparent 65%), var(--bg-dark);
+  overflow: hidden;
+}
+
+/* Film grain halus menggunakan repeating-radial-gradient */
+.film-grain {
+  position: fixed;
+  inset: -20%;
+  z-index: var(--z-grain);
+  pointer-events: none;
+  opacity: 0.05;
+  background-image:
+    repeating-radial-gradient(
+      circle at 17% 32%,
+      rgba(242, 234, 216, 0.85) 0,
+      rgba(18, 16, 14, 0.85) 1px,
+      transparent 2px,
+      transparent 5px
+    ),
+    repeating-radial-gradient(
+      circle at 78% 64%,
+      rgba(244, 201, 122, 0.65) 0,
+      rgba(18, 16, 14, 0.9) 1px,
+      transparent 2px,
+      transparent 6px
+    );
+  background-size: 9px 9px, 13px 13px;
+}
+
+/* Tipografi & komponen utilitas semantik */
+.mono-label {
+  font-family: var(--font-mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.serif-text {
+  font-family: var(--font-serif);
+}
+
+.archive-kicker {
+  display: inline-block;
+  font-size: 0.7rem;
+  color: var(--tungsten);
+  opacity: 0.86;
+}
+
+.stamp-badge {
+  display: inline-block;
+  padding: 0.2rem 0.5rem;
+  border: 1.5px solid var(--stamp-red);
+  border-radius: 2px;
+  color: var(--stamp-red);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  transform: rotate(-1.5deg);
+}
+
+/* Stage & transisi scene memakai opacity dan transform */
+.stage {
+  position: relative;
+  width: 100%;
+  height: 100svh;
+}
+
+.scene {
+  position: absolute;
+  inset: 0;
+  z-index: var(--z-scene);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100svh;
+  padding: max(1.25rem, env(safe-area-inset-top)) 1.15rem max(1.35rem, env(safe-area-inset-bottom));
+  opacity: 0;
+  transform: translateY(14px) scale(0.985);
+  pointer-events: none;
+  visibility: hidden;
+  transition:
+    opacity var(--dur-scene) var(--ease-smooth),
+    transform var(--dur-scene) var(--ease-smooth),
+    visibility 0s linear var(--dur-scene);
+}
+
+.scene.is-active {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+  visibility: visible;
+  transition:
+    opacity var(--dur-scene) var(--ease-smooth),
+    transform var(--dur-scene) var(--ease-smooth),
+    visibility 0s linear 0s;
+}
+
+.scene-inner {
+  width: 100%;
+  max-width: 440px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.95rem;
+  text-align: center;
+}
+
+.scene-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.scene-title {
+  margin: 0;
+  font-size: clamp(1.28rem, 4.4vw, 1.7rem);
+  font-weight: 400;
+  color: var(--paper);
+}
+
+.scene-hint {
+  margin: 0;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+
+.scene-subhint {
+  margin: 0.25rem 0 0;
+  font-size: 0.66rem;
+  color: rgba(242, 234, 216, 0.48);
+}
+
+/* Tombol */
+.scene-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  width: 100%;
+  margin-top: 0.25rem;
+}
+
+.scene-actions-compact {
+  margin-top: 0;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.68rem 1.25rem;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  transition:
+    transform 180ms var(--ease-smooth),
+    opacity 180ms var(--ease-smooth),
+    background-color 180ms ease,
+    border-color 180ms ease;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn-primary {
+  background-color: var(--tungsten);
+  color: var(--ink);
+  font-weight: 700;
+  box-shadow: 0 6px 20px rgba(244, 201, 122, 0.2);
+}
+
+.btn-secondary {
+  background-color: var(--paper);
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.btn-ghost {
+  border: 1px solid var(--border-warm);
+  background-color: rgba(34, 29, 25, 0.72);
+  color: var(--paper);
+  padding: 0.58rem 0.9rem;
+  font-size: 0.74rem;
+}
+
+.btn-ghost:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.btn-link {
+  min-height: 36px;
+  padding: 0.35rem 0.65rem;
+  font-size: 0.68rem;
+  color: var(--text-muted);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Persistent Top-Right Mute Button */
+.mute-toggle {
+  position: fixed;
+  top: max(0.85rem, env(safe-area-inset-top));
+  right: max(0.85rem, env(safe-area-inset-right));
+  z-index: var(--z-hud);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 38px;
+  padding: 0.4rem 0.75rem;
+  border: 1px solid var(--border-warm);
+  border-radius: 999px;
+  background-color: rgba(18, 16, 14, 0.84);
+  color: var(--paper);
+  font-size: 0.7rem;
+  backdrop-filter: blur(4px);
+}
+
+.mute-toggle[hidden],
+[hidden] {
+  display: none !important;
+}
+
+.mute-bars {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 11px;
+}
+
+.mute-bars span {
+  width: 2.5px;
+  height: 100%;
+  border-radius: 1px;
+  background-color: var(--tungsten);
+  transform-origin: bottom;
+  animation: eq-bounce 900ms ease-in-out infinite alternate;
+}
+
+.mute-bars span:nth-child(2) {
+  animation-delay: 180ms;
+}
+
+.mute-bars span:nth-child(3) {
+  animation-delay: 360ms;
+}
+
+.mute-toggle.is-muted .mute-bars span {
+  animation: none;
+  transform: scaleY(0.28);
+  background-color: var(--stamp-red);
+}
+
+@keyframes eq-bounce {
+  0% {
+    transform: scaleY(0.3);
+  }
+  100% {
+    transform: scaleY(1);
+  }
+}
+
+/* Hormati preferensi pengguna untuk mengurangi gerak */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 120ms !important;
+    scroll-behavior: auto !important;
+  }
+}

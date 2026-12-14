@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 250" fill="none">
+  <!-- Wooden Plinth -->
+  <rect x="10" y="14" width="300" height="222" rx="14" fill="#2A211A" stroke="#4D3D30" stroke-width="2.5"/>
+  <rect x="20" y="24" width="280" height="202" rx="8" fill="#1D1712" stroke="#3A2E24" stroke-width="1.5"/>
+  <!-- Platter Recess -->
+  <circle cx="132" cy="125" r="92" fill="#12100E" stroke="#3D3228" stroke-width="2"/>
+  <circle cx="132" cy="125" r="85" stroke="#F4C97A" stroke-width="0.75" opacity="0.22"/>
+  <!-- Corner Brass Screws -->
+  <circle cx="32" cy="36" r="3.5" fill="#9C7B47"/>
+  <circle cx="288" cy="36" r="3.5" fill="#9C7B47"/>
+  <circle cx="32" cy="214" r="3.5" fill="#9C7B47"/>
+  <circle cx="288" cy="214" r="3.5" fill="#9C7B47"/>
+  <!-- Tonearm Base Mount -->
+  <circle cx="262" cy="68" r="22" fill="#2F261F" stroke="#7A6242" stroke-width="2"/>
+  <circle cx="262" cy="68" r="12" fill="#171310"/>
+  <!-- Speed Selector & Archive Plate -->
+  <rect x="242" y="170" width="44" height="36" rx="4" fill="#241D17" stroke="#5B4837" stroke-width="1.2"/>
+  <circle cx="255" cy="188" r="4" fill="#9E3B33"/>
+  <rect x="266" y="182" width="12" height="12" rx="2" fill="#8C6D3F"/>
+  <!-- Small Brass Tag -->
+  <rect x="26" y="198" width="52" height="16" rx="2" fill="#F2EAD8" opacity="0.88"/>
+  <line x1="32" y1="206" x2="72" y2="206" stroke="#231F1B" stroke-width="1.5" stroke-dasharray="6 3"/>
+</svg>

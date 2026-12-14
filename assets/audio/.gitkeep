@@ -1,0 +1,3 @@
+# Tempatkan file audio Anda di folder ini:
+# - bgm.mp3 (musik latar, diputar di Scene 2 dengan fade-in ke volume 0.45)
+# - sfx-switch.mp3 (efek suara saklar tali lampu di Scene 1, opsional)

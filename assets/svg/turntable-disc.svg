@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <circle cx="100" cy="100" r="96" fill="#171412" stroke="#362E28" stroke-width="2"/>
+  <!-- Grooves -->
+  <circle cx="100" cy="100" r="88" stroke="#2B2520" stroke-width="1"/>
+  <circle cx="100" cy="100" r="78" stroke="#241F1B" stroke-width="1.5"/>
+  <circle cx="100" cy="100" r="68" stroke="#2D2722" stroke-width="1"/>
+  <circle cx="100" cy="100" r="58" stroke="#241F1B" stroke-width="1.5"/>
+  <circle cx="100" cy="100" r="48" stroke="#2D2722" stroke-width="1"/>
+  <!-- Light Sheens -->
+  <path d="M36 44 A82 82 0 0 1 154 38" stroke="#F4C97A" stroke-width="2" stroke-linecap="round" opacity="0.16"/>
+  <path d="M44 162 A82 82 0 0 0 162 154" stroke="#F4C97A" stroke-width="1.5" stroke-linecap="round" opacity="0.12"/>
+  <!-- Archive Center Label -->
+  <circle cx="100" cy="100" r="32" fill="#9E3B33" stroke="#F2EAD8" stroke-width="1.5"/>
+  <circle cx="100" cy="100" r="24" stroke="#F2EAD8" stroke-width="0.8" stroke-dasharray="3 2" opacity="0.7"/>
+  <text x="100" y="88" text-anchor="middle" fill="#F2EAD8" font-family="Courier New, monospace" font-size="6.5" letter-spacing="1.2">ARCHIVE 33</text>
+  <text x="100" y="117" text-anchor="middle" fill="#F2EAD8" font-family="Courier New, monospace" font-size="6" letter-spacing="1">SIDE A</text>
+  <!-- Center Spindle Hole -->
+  <circle cx="100" cy="100" r="5" fill="#F4C97A" stroke="#231F1B" stroke-width="1.5"/>
+</svg>

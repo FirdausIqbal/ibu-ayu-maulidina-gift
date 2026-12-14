@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Arsip Ulang Tahun — Maulidina</title>
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/scenes.css">
+  <script defer src="assets/js/data.js"></script>
+  <script defer src="assets/js/state.js"></script>
+  <script defer src="assets/js/audio.js"></script>
+  <script defer src="assets/js/scenes/scene1-lamp.js"></script>
+  <script defer src="assets/js/scenes/scene2-music.js"></script>
+  <script defer src="assets/js/scenes/scene3-projector.js"></script>
+  <script defer src="assets/js/scenes/scene4-cake.js"></script>
+  <script defer src="assets/js/scenes/scene5-letter.js"></script>
+  <script defer src="assets/js/scenes/scene6-closing.js"></script>
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Lapisan Film Grain Halus -->
+    <div class="film-grain" aria-hidden="true"></div>
+
+    <!-- Kontrol Mute/Unmute Persisten (muncul setelah musik aktif di Scene 2) -->
+    <button
+      id="global-mute-btn"
+      class="mute-toggle mono-label"
+      type="button"
+      aria-pressed="false"
+      aria-label="Bisukan atau nyalakan musik latar"
+      hidden
+    >
+      <span class="mute-bars" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </span>
+      <span id="global-mute-label">Mute</span>
+    </button>
+
+    <!-- Audio Elements -->
+    <audio id="bgm-audio" preload="auto" loop src="assets/audio/bgm.mp3"></audio>
+    <audio id="sfx-switch-audio" preload="auto" src="assets/audio/sfx-switch.mp3"></audio>
+
+    <main id="stage" class="stage">
+      <!-- SCENE 1: Ruangan Gelap & Tali Lampu -->
+      <section class="scene scene-1 is-active" data-scene="1" aria-hidden="false" aria-label="Ruangan gelap dan tali lampu">
+        <div class="lamp-glow" aria-hidden="true"></div>
+        <div class="lamp-flicker" aria-hidden="true"></div>
+
+        <div class="lamp-cord-anchor">
+          <button
+            id="pull-cord-btn"
+            class="pull-cord-btn"
+            type="button"
+            aria-label="Tarik atau ketuk untuk nyalakan lampu"
+          >
+            <img
+              src="assets/svg/pull-cord.svg"
+              alt=""
+              class="pull-cord-svg"
+              draggable="false"
+            >
+          </button>
+        </div>
+
+        <div class="scene-1-prompt">
+          <span class="archive-kicker mono-label" id="scene1-kicker">REEL 01 // PEMBUKA</span>
+          <p id="scene1-hint" class="scene-hint mono-label">Tarik untuk nyalakan lampu</p>
+          <p class="scene-subhint mono-label">Geser ke bawah, ketuk, atau tekan Enter</p>
+        </div>
+      </section>
+
+      <!-- SCENE 2: Animasi Menyalakan Musik -->
+      <section class="scene scene-2" data-scene="2" aria-hidden="true" aria-label="Menyalakan pemutar piringan hitam">
+        <div class="scene-inner">
+          <header class="scene-header">
+            <span class="archive-kicker mono-label">REEL 02 // SUARA LATAR</span>
+            <h1 id="scene2-title" class="scene-title serif-text">Putar Piringan Kenangan</h1>
+          </header>
+
+          <div id="turntable-stage" class="turntable-stage">
+            <img src="assets/svg/turntable-base.svg" alt="" class="turntable-base" draggable="false">
+            <img src="assets/svg/turntable-disc.svg" alt="Piringan hitam dokumenter" class="turntable-disc" draggable="false">
+            <img src="assets/svg/turntable-arm.svg" alt="" class="turntable-arm" draggable="false">
+          </div>
+
+          <div id="audio-wave" class="audio-wave" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+          </div>
+
+          <p id="music-status" class="scene-hint mono-label">Piringan dalam keadaan diam.</p>
+
+          <div class="scene-actions">
+            <button id="music-start-btn" class="btn btn-primary" type="button">Nyalakan Musik</button>
+            <button id="music-next-btn" class="btn btn-secondary" type="button" hidden>Lanjut</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCENE 3: Proyektor Foto Kenangan -->
+      <section class="scene scene-3" data-scene="3" aria-hidden="true" aria-label="Proyektor foto kenangan">
+        <div class="projector-beam" aria-hidden="true"></div>
+        <div class="scene-inner">
+          <header class="scene-header">
+            <span class="archive-kicker mono-label">REEL 03 // PROYEKSI ARSIP</span>
+          </header>
+
+          <article class="projector-frame">
+            <div class="projector-meta">
+              <span id="proj-counter" class="mono-label">ARSIP 01 / 04</span>
+              <span id="proj-date" class="stamp-badge mono-label">14 DES 2026</span>
+            </div>
+
+            <div class="projector-viewport">
+              <img id="projector-image" class="projector-img" src="" alt="" draggable="false">
+              <div id="projector-shutter" class="projector-shutter" aria-hidden="true"></div>
+            </div>
+
+            <div class="projector-caption-box">
+              <p id="proj-location" class="proj-location mono-label"></p>
+              <p id="proj-caption" class="proj-caption serif-text"></p>
+            </div>
+          </article>
+
+          <div class="projector-controls">
+            <button id="proj-prev-btn" class="btn btn-ghost" type="button">Sebelumnya</button>
+            <div id="proj-dots" class="proj-dots" role="tablist" aria-label="Indikator slide arsip"></div>
+            <button id="proj-next-btn" class="btn btn-ghost" type="button">Berikutnya</button>
+          </div>
+
+          <div class="scene-actions scene-actions-compact">
+            <button id="proj-continue-btn" class="btn btn-primary" type="button" hidden>Lanjut ke Kue Ulang Tahun</button>
+            <button id="proj-skip-btn" class="btn btn-link mono-label" type="button">Lanjut langsung</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCENE 4: Kue Ulang Tahun — Nyalakan & Tiup Lilin -->
+      <section class="scene scene-4" data-scene="4" aria-hidden="true" aria-label="Kue ulang tahun dan lilin">
+        <div class="cake-ambient-glow" aria-hidden="true"></div>
+        <div class="scene-inner">
+          <header class="scene-header">
+            <span class="archive-kicker mono-label">REEL 04 // HARAPAN &amp; LILIN</span>
+            <h2 id="scene4-title" class="scene-title serif-text">Nyalakan Lilin</h2>
+          </header>
+
+          <div class="cake-stage">
+            <div id="candles-row" class="candles-row">
+              <button class="candle" type="button" data-candle-index="0" aria-label="Nyalakan lilin pertama">
+                <span class="candle-smoke" aria-hidden="true">
+                  <span class="smoke-wisp"></span>
+                  <span class="smoke-wisp"></span>
+                </span>
+                <span class="candle-flame" aria-hidden="true">
+                  <span class="flame-outer"></span>
+                  <span class="flame-inner"></span>
+                </span>
+                <span class="candle-wick" aria-hidden="true"></span>
+                <span class="candle-body" aria-hidden="true"></span>
+              </button>
+
+              <button class="candle" type="button" data-candle-index="1" aria-label="Nyalakan lilin kedua">
+                <span class="candle-smoke" aria-hidden="true">
+                  <span class="smoke-wisp"></span>
+                  <span class="smoke-wisp"></span>
+                </span>
+                <span class="candle-flame" aria-hidden="true">
+                  <span class="flame-outer"></span>
+                  <span class="flame-inner"></span>
+                </span>
+                <span class="candle-wick" aria-hidden="true"></span>
+                <span class="candle-body" aria-hidden="true"></span>
+              </button>
+
+              <button class="candle" type="button" data-candle-index="2" aria-label="Nyalakan lilin ketiga">
+                <span class="candle-smoke" aria-hidden="true">
+                  <span class="smoke-wisp"></span>
+                  <span class="smoke-wisp"></span>
+                </span>
+                <span class="candle-flame" aria-hidden="true">
+                  <span class="flame-outer"></span>
+                  <span class="flame-inner"></span>
+                </span>
+                <span class="candle-wick" aria-hidden="true"></span>
+                <span class="candle-body" aria-hidden="true"></span>
+              </button>
+            </div>
+
+            <img src="assets/svg/birthday-cake.svg" alt="Ilustrasi kue ulang tahun" class="cake-svg" draggable="false">
+          </div>
+
+          <p id="cake-instruction" class="scene-hint mono-label">Ketuk tiap lilin atau tekan tombol di bawah.</p>
+
+          <div class="scene-actions">
+            <button id="light-candles-btn" class="btn btn-primary" type="button">Nyalakan lilin</button>
+
+            <div id="blow-control" class="blow-control" hidden>
+              <div class="blow-meter" aria-hidden="true">
+                <div id="blow-meter-fill" class="blow-meter-fill"></div>
+              </div>
+              <button
+                id="blow-candles-btn"
+                class="btn btn-primary btn-hold"
+                type="button"
+                aria-label="Tahan untuk tiup lilin"
+              >
+                Tahan untuk tiup lilin
+              </button>
+            </div>
+
+            <button id="cake-continue-btn" class="btn btn-primary" type="button" hidden>Lanjut ke Kartu Ucapan</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCENE 5: Kartu Ucapan per Paragraf Kertas -->
+      <section class="scene scene-5" data-scene="5" aria-hidden="true" aria-label="Kartu ucapan arsip">
+        <div class="scene-inner">
+          <header class="scene-header">
+            <span class="archive-kicker mono-label">REEL 05 // SURAT ARSIP</span>
+            <h2 id="scene5-recipient" class="scene-title serif-text">Untuk Maulidina</h2>
+          </header>
+
+          <div id="paper-deck" class="paper-deck" aria-live="polite">
+            <article id="active-paper-sheet" class="paper-sheet">
+              <div class="paper-sheet-head">
+                <span id="paper-sheet-num" class="mono-label">LEMBAR 01 / 04</span>
+                <span id="paper-sheet-stamp" class="stamp-badge mono-label">CATATAN</span>
+              </div>
+              <p id="paper-salutation" class="paper-salutation serif-text"></p>
+              <p id="paper-body" class="paper-body serif-text"></p>
+              <p id="paper-signature" class="paper-signature serif-text" hidden></p>
+            </article>
+          </div>
+
+          <div class="scene-actions">
+            <button id="letter-next-btn" class="btn btn-primary" type="button">Paragraf berikutnya</button>
+            <button id="letter-full-btn" class="btn btn-secondary" type="button" hidden>Tampilkan surat lengkap</button>
+            <button id="letter-continue-btn" class="btn btn-ghost" type="button" hidden>Lanjut ke Penutup</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCENE 6: Penutup & Kembali ke Awal -->
+      <section class="scene scene-6" data-scene="6" aria-hidden="true" aria-label="Penutup arsip ulang tahun">
+        <div class="scene-inner">
+          <div class="closing-card">
+            <span id="closing-stamp" class="stamp-badge mono-label">ARSIP TERSIMPAN</span>
+            <h2 id="closing-title" class="closing-title serif-text">Selamat Ulang Tahun</h2>
+            <p id="closing-message" class="closing-message serif-text"></p>
+            <p id="closing-meta" class="closing-meta mono-label"></p>
+          </div>
+
+          <div class="scene-actions">
+            <button id="restart-btn" class="btn btn-primary" type="button">Kembali ke awal</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Modal Surat Lengkap (Scene 5) -->
+    <div
+      id="full-letter-modal"
+      class="letter-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-letter-title"
+      hidden
+    >
+      <div class="letter-modal-backdrop" id="letter-modal-backdrop"></div>
+      <div class="letter-modal-dialog">
+        <div class="letter-modal-paper">
+          <div class="paper-sheet-head">
+            <span id="modal-archive-code" class="mono-label">DOC-BDAY-01</span>
+            <span id="modal-archive-date" class="stamp-badge mono-label">14 DESEMBER 2026</span>
+          </div>
+          <h2 id="modal-letter-title" class="modal-letter-title serif-text">Surat Lengkap</h2>
+          <p id="modal-salutation" class="paper-salutation serif-text"></p>
+          <div id="modal-paragraphs" class="modal-paragraphs"></div>
+          <p id="modal-signature" class="paper-signature serif-text"></p>
+        </div>
+        <div class="letter-modal-footer">
+          <button id="close-letter-modal-btn" class="btn btn-secondary" type="button">Tutup surat</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
