@@ -23,12 +23,28 @@
 
     let activeEl = null;
     sceneEls.forEach(function (el) {
-      const isTarget = Number(el.getAttribute("data-scene")) === targetNum;
-      el.classList.toggle("is-active", isTarget);
-      el.setAttribute("aria-hidden", String(!isTarget));
-      if (isTarget) {
+      if (Number(el.getAttribute("data-scene")) === targetNum) {
         activeEl = el;
       }
+    });
+
+    // Lepaskan fokus dari scene sebelumnya sebelum memasang aria-hidden/inert
+    const activeFocused = document.activeElement;
+    if (
+      activeFocused &&
+      typeof activeFocused.blur === "function" &&
+      activeFocused.closest &&
+      activeFocused.closest(".scene") &&
+      (!activeEl || !activeEl.contains(activeFocused))
+    ) {
+      activeFocused.blur();
+    }
+
+    sceneEls.forEach(function (el) {
+      const isTarget = el === activeEl;
+      el.classList.toggle("is-active", isTarget);
+      el.inert = !isTarget;
+      el.setAttribute("aria-hidden", String(!isTarget));
     });
 
     const controller = app.scenes["scene" + targetNum];
@@ -41,9 +57,9 @@
     }
 
     if (activeEl) {
-      setTimeout(function () {
+      requestAnimationFrame(function () {
         focusSceneTarget(activeEl);
-      }, 120);
+      });
     }
   }
 

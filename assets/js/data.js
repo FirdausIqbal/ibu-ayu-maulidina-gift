@@ -96,7 +96,7 @@
           "Semoga di usia yang baru, kesehatan selalu menyertai langkahmu, hal-hal baik datang tepat pada waktunya, dan hatimu selalu menemukan alasan sederhana untuk merasa hangat.",
           "Teruslah melangkah dengan caramu yang jujur dan penuh cahaya. Dunia selalu lebih baik dengan kehadiranmu di dalamnya.",
         ],
-        signature: "Dengan doa terbaik,\nSahabatmu",
+        signature: "Dengan doa terbaik,\nTim Harjasari",
       },
     },
 
