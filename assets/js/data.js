@@ -6,7 +6,7 @@
 (function (app) {
   app.data = {
     recipientName: "Maulidina",
-    pageTitle: "Arsip Ulang Tahun — Maulidina",
+    pageTitle: "Arsip Ulang Tahun — Ayu Maulidina",
     archiveMeta: {
       code: "DOC-BDAY-01",
       dateStamp: "14 DESEMBER 2026",
@@ -36,7 +36,7 @@
       skipButton: "Lanjut langsung",
       slides: [
         {
-          image: "assets/images/slide-01.svg",
+          image: "assets/images/slide-01.jpeg",
           alt: "Ilustrasi arsip pagi hangat dan secangkir kopi di dekat jendela",
           dateStamp: "14 DES 2023",
           location: "RUANG TENGAH // PAGI HARI",
@@ -89,7 +89,7 @@
       closeModalButton: "Tutup surat",
       modalTitle: "Surat Lengkap",
       letter: {
-        salutation: "Hai Maulidina,",
+        salutation: "Hai Ibu Ayu Maulidina,",
         paragraphs: [
           "Selamat ulang tahun. Di sela waktu yang berjalan begitu cepat, arsip kecil ini dibuat agar kamu punya satu ruang tenang untuk berhenti sejenak dan merayakan dirimu sendiri.",
           "Terima kasih sudah bertumbuh sejauh ini—melewati hari-hari yang mudah maupun hari-hari yang diam-diam menguji kesabaranmu dengan keteguhan yang luar biasa.",
@@ -102,7 +102,7 @@
 
     scene6: {
       stamp: "ARSIP TERSIMPAN",
-      title: "Selamat Ulang Tahun, Maulidina",
+      title: "Selamat Ulang Tahun, Ibu Ayu Maulidina",
       message: "Terima kasih telah membuka seluruh gulungan kenangan hari ini. Semoga tahun barumu dipenuhi ketenangan dan kebahagiaan.",
       meta: "DOC-BDAY-01 // SELESAI",
       restartButton: "Kembali ke awal",
